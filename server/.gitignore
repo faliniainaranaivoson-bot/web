@@ -1,0 +1,6 @@
+# Dépendances
+node_modules/
+
+# Logs
+npm-debug.log*
+*.log

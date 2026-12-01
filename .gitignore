@@ -1,0 +1,19 @@
+#Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editeur
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# variables d'environnement
+.env
+.env.local
+.env.*.local
+
+# Logs généraux
+*.log
